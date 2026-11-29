@@ -2,7 +2,7 @@
 Title: "Social Media & Youth: The Well-Being of the SELF"
 Date: 2026-10-13
 Issue: Issue 4
-Citation: Logan, Rebecca. "Social Media & Youth: The Well-Being of the SELF" CTS Portfolio, 2023. https://sites.google.com/view/ctsportfolio/cts-1000/final-project
+Citation: Logan, Rebecca. "Social Media & Youth: The Well-Being of the SELF", CTS Portfolio, 2023. https://sites.google.com/view/ctsportfolio/cts-1000/final-project
 Tags: Identity & Personal Experience, Mental Health & Wellness, Articles & Essays
 Authors: Rebecca Logan 
 Bio: Rebecca Logan is an undergraduate student at the University of Guelph studying Culture and Technology Studies and Sociology. She is interested in how technology shapes people and society, how society changes over time, and how we learn to navigate an increasingly digital world. Outside of school, she enjoys spending time with friends and family, travelling, and staying active.
