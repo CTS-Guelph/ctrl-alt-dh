@@ -34,7 +34,7 @@ Additionally, the more you interact with others, the more you are able to gain a
 ## The Posts...
 
 <figure style="float: right; width: 60%; margin: 15px 0 30px 20px;">
-  <img src="{static}/images/issue4-images/LoganRebeccaimg1" alt="Sad girl painting her face happy on Instagram" style="width: 100%; display: block;">
+  <img src="{static}/images/issue4-images/LoganRebeccaImg1" alt="Sad girl painting her face happy on Instagram" style="width: 100%; display: block;">
   <figcaption style="display: block; width: 100%; clear: both; text-align: left; margin-top: 10px;">
     <em>Figure 1. Shows how many people show a different version of themselves online. Image found on <a href="https://tiltedcrownblog.tumblr.com/post/184200241007/how-does-social-media-affect-your-self-concept">Tilted Crown</a>. Original creator not identified.</em>
   </figcaption>
@@ -82,7 +82,7 @@ sense of self (Psych Central 2014). As well, posting and viewing posts on social
 <div style="display: flex; gap: 15px; justify-content: center; align-items: flex-start; margin: 20px 0;">
 
   <figure style="flex: 1; min-width: 0; margin: 0;">
-    <img src="images/Time.webp" alt="A phone screen with an hourglass timer " style="width: 100%; height: auto;">
+    <img src="{static}/images/issue4-images/LoganRebeccaImg2" alt="A phone screen with an hourglass timer " style="width: 100%; height: auto;">
     <h3 style="text-align: center;">Reduce Screen Time</h3>
     <figcaption>
       <em>Figure 2. Shows how you can reduce screen time. Image <a href="https://tiltedcrownblog.tumblr.com/post/184200241007/how-does-social-media-affect-your-self-concept">Credits</a></em>
