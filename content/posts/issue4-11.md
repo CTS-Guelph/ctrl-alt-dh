@@ -34,7 +34,7 @@ Additionally, the more you interact with others, the more you are able to gain a
 ## The Posts...
 
 <figure style="float: right; width: 60%; margin: 15px 0 30px 20px;">
-  <img src="{static}/images/issue4-images/loganrebeccaimg1" alt="Sad girl painting her face happy on Instagram" style="width: 100%; display: block;">
+  <img src="{static}/images/issue4-images/LoganRebeccaimg1" alt="Sad girl painting her face happy on Instagram" style="width: 100%; display: block;">
   <figcaption style="display: block; width: 100%; clear: both; text-align: left; margin-top: 10px;">
     <em>Figure 1. Shows how many people show a different version of themselves online. Image found on <a href="https://tiltedcrownblog.tumblr.com/post/184200241007/how-does-social-media-affect-your-self-concept">Tilted Crown</a>. Original creator not identified.</em>
   </figcaption>
