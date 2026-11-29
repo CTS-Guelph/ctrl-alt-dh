@@ -24,6 +24,7 @@ The way objects are encoded in a digital database can shape the way that the obj
 <figure align="center" class="art-image">
 <img src="{static}/images/issue4-images/ColeSierraImg1.webp"
 	alt=”Drawing of Girl in black and white with cloud of scrambled lines above her head. She has a tear rolling down her face.”>
+</br>
 <sub> (Drawing of Girl in black and white with cloud of scrambled lines above her head. She has a tear rolling down her face.)
 
 # Works Cited
