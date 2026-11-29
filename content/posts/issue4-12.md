@@ -20,10 +20,10 @@ The origin of the drawing was the University of Guelph in the year 2024. There i
 	As I have stated multiple times before, bias is not something that can really be avoided within this museum, as a lot of people go into it with false ideologies. I do, however, have the hope that once people see what the museum has to offer, their minds can be changed. Then, with the new information they have gathered, they can spread awareness.	 
 
 	 The way objects are encoded in a digital database can shape the way that the objects are viewed and perceived. Unfortunately, bias can not be avoided in pretty much every aspect of life, so in the future this exhibit may be viewed differently, hopefully for the better. In the hopes that this illness will become destigmatized, this exhibit will be the first step in helping people understand themselves. We must understand that when we consume data, there is a very high chance that there are other influences that may change the history of objects. Regardless, the overall message of the exhibit is to help people understand OCD and the experience of the people who live with it. In 100 years, technology and medications will be more advanced, which can hopefully expand the exhibit a lot. It has always been my goal to help people find themselves, as I was someone who was diagnosed very late in life. If people realize that they are not alone, they can grasp the diagnosis better and get the treatment they need.
+
 <figure class="art-image">
 <img src="{static}/images/issue4-images/ColeSierraImg1.webp"
-
-     alt=”Drawing of Girl in black and white with cloud of scrambled lines above her head. She has a tear rolling down her face.”>
+	alt=”Drawing of Girl in black and white with cloud of scrambled lines above her head. She has a tear rolling down her face.”>
 
 # Works Cited
 Mayo Clinic. 2023. “Obsessive-Compulsive Disorder (OCD).” Mayo Clinic. December 21, 2023. 
