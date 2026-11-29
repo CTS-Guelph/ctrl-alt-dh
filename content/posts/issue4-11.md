@@ -90,7 +90,7 @@ sense of self (Psych Central 2014). As well, posting and viewing posts on social
   </figure>
 
   <figure style="flex: 1; min-width: 0; margin: 0;">
-    <img src="images/Sun.webp" alt="Cartoon image of a young girl in a field enjoying nature." style="width: 100%; height: auto;">
+    <img src="{static}/images/issue4-images/LoganRebeccaImg3.webp" alt="Cartoon image of a young girl in a field enjoying nature." style="width: 100%; height: auto;">
     <h3 style="text-align: center;">Get Active and Enjoy Nature</h3>
     <figcaption>
       <em>Figure 3. Shows how being out and enjoying nature can be beneficial. Image <a href="https://www.google.com/url?q=https%3A%2F%2Fwww.bostonglobe.com%2Flifestyle%2Fstyle%2F2015%2F04%2F10%2Fdeepbreath%2FUOWTjEkUUQtYmPf4E4PcHK%2Fstory.html&sa=D">credits</a></em>
