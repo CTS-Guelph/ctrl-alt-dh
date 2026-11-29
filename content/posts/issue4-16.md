@@ -1,6 +1,6 @@
 ---
 Title: "Steam and Digital Surveillance: A Self-Portrait Collage"
-Date: 2026-11-25 20:20
+Date: 2026-4-7
 Issue: Issue 4
 Citation: "Robertson, William. “Steam and Digital Surveillance: A Self-Portrait Collage.” CTRL+ALT+DH, no. 4 (November 25, 2026)."
 Tags: Power & Surveillance, Capitalism, Identity & Personal Experience, Articles & Essays, Art & Image-Based
