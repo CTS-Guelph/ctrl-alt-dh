@@ -4,11 +4,9 @@ Slug: issue-4
 Summary: Issue 04 Index
 Category: issues
 
-<!-- The cover of our issue-->
-<div class="index-cover">
-<figure>
-<img src="{static}/images/cover-issue4.webp">
-</figure>
+<div style="display: flex; gap: 10px;">
+	<img src="{static}/images/cover-issue4-1.webp" style="width: 50%;" alt="Issue Cover by Georgia Benjamin and Ryann Beachli"/>
+	<img src="{static}/images/cover-issue4-2.webp" style="width: 50%;" alt="Issue Cover by Georgia Benjamin and Ryann Beachli"/>
 </div>
 
 
