@@ -33,7 +33,7 @@ This poster encompasses the whole project by looking at the plan of the games, d
 <summary> Click Here to See Full Poster </summary>
 <p align="center"> 
   <!--- As I said, I learned how to make collapsible sections, I also learned how to make things centered for organization https://gist.github.com/DavidWells/7d2e0e1bc78f4ac59a123ddf8b74932d --->
-  <img width="700" height="900" alt="Image of Final Project Poster" src="https://github.com/user-attachments/assets/736e745b-73f3-451e-bc0e-545257860f8b" />
+  <img width="700" height="900" alt="Image of Final Project Poster" src="{static}/images/issue4-images/tomhendriksimpactimg1" />
 <p align="center"> 
 <sub> (Image of the final poster showing the overall project. This includes a project summary, why the project matters, all the games I built, steps it took to create the project, study and topic discoveries, and game ratings.) </sub> 
 </p>
@@ -44,7 +44,7 @@ This poster encompasses the whole project by looking at the plan of the games, d
 ## Final Project Games
 
 <p align="center"> 
-<img width="1000" height="220" alt="Screenshot of all the different game logos, created by Base44. https://base44.com/" src="https://github.com/user-attachments/assets/32c49dbc-61df-4b5f-84f7-5316de3433f1" />
+<img width="1000" height="220" alt="Screenshot of all the different game logos, created by Base44. https://base44.com/" src="{static}/images/issue4-images/tomhendriksimpactimg2" />
 </p>
 
 | Cyber Breach - Game 1 |  Fireway Freeway - Game 2 | Virus Oversight - Game 3 | Shield Your Password - Game 1 2.0 |
@@ -59,7 +59,7 @@ This poster encompasses the whole project by looking at the plan of the games, d
 # Project Development
 To complete this project, I needed an organized plan:
 <p align="center">
-<img width="675" height="270" alt="Middle of Final Project Poster" src="https://github.com/user-attachments/assets/7b642e59-a54a-4810-9729-10dc77820034" />
+<img width="675" height="270" alt="Middle of Final Project Poster" src="{static}/images/issue4-images/tomhendriksimpactimg3" />
 </p>
 <p align="center"> 
 <sub> (Image of the overview of project, taken from the middle of the final project poster. This poster includes the steps taken to complete the project.) </sub>
@@ -73,7 +73,7 @@ First, I needed to research cybersecurity behaviours and serious game design to 
 <!--- I added a hyperlink to my website where I researched the games (Links & Citations Requirement)--->
 
 ### Stage 2: Revised Prototypes 
-<img align="right" width="350" height="420" alt="Images of Progress of Games that were Created through Base44. https://base44.com/" src="https://github.com/user-attachments/assets/1f870ec5-97d4-4692-af10-7748d5a54c61"> 
+<img align="right" width="350" height="420" alt="Images of Progress of Games that were Created through Base44. https://base44.com/" src="{static}/images/issue4-images/tomhendriksimpactimg4"> 
 
 Second, each game was built through Base44 (an A.I. website builder), which means it was easy to create prototypes, but harder to get everything perfect. Each game went through 9-12 prototype versions. Each prototype was refined based on usability, clarity, and interaction timing. There continued to be prototypes built of Game 1 build near the end, since it was the oldest and least polished of the games. However, Game 1 2.0 was never reviewed.
 
@@ -123,7 +123,7 @@ This shows prototypes 2, 5, and the final. Images </br> are screenshotted from B
 ### Stage 4: Data Analysis and Reflection
 This was one of the most satisfying parts since I got to see what my work led up to. This stage involved gathering the information from all three games and identifying connections between their results. After reviewing the findings, I realized that I needed  to seperate the study and topic discoveries. While some findings came at the end of the project through the results, others were discovered throughout the development process itself. Click on the hyperlink under **"Project Discoveries and Results"** below to look at my findings in more detail. 
 <p align="center"> 
-  <img width="1000" height="250" alt="Bottom of Project Poster" src="https://github.com/user-attachments/assets/9220b77a-a699-4c33-a4d0-cdbea352d1fd" />
+  <img width="1000" height="250" alt="Bottom of Project Poster" src="{static}/images/issue4-images/tomhendriksimpactimg5" />
 </p>
 <p align="center"> 
 <sub> (Bottom of project poster that shows the results from questionnaires of Tally on the three games. This includes whether the games simulated a high-pressure environment, whether the distraction was successful, and the overall ratings of the games.) </sub>
@@ -138,7 +138,7 @@ One major challenge I had was encouraging users to complete the review. While ma
 
 ### 2. Balancing the Serious vs. Entertainment Elements of the Games
 
-<img align="right" width="150" height="225" alt="Image of Locky from Game 1 Prototype, created by and image screenshotted from Base44. https://base44.com/" src="https://github.com/user-attachments/assets/bdf74d96-0391-4d80-84ae-080a3b3949a5" />
+<img align="right" width="150" height="225" alt="Image of Locky from Game 1 Prototype, created by and image screenshotted from Base44. https://base44.com/" src="{static}/images/issue4-images/tomhendriksimpactimg6" />
 
 Throughout this project, I struggled to balance the serious and entertaining aspects of the games. This challenge became especially important when elements like bright colors, bouncy visuals, and star effects felt inappropriate for a serious theme, such as being hacked. For example, the image on the right shows a small bot named “Locky,” which used these playful features to give players advice. However, it was part of an earlier prototype and was removed because it did not align with the tone I wanted for the final design.
 <br><br><br><br><br>
@@ -154,7 +154,7 @@ Reddit banned three different accounts I had because I repeatedly reposted my ga
 
 One aspect I really enjoy in many games is the use of 3D environments, which I also believe they can be especially effective in simulation-based games. However, Base44 has a significantly difficult time properly integrating movement within 3D spaces. At times, I would end up outside the boundaries of the environment, vehicles would clip through my character, or I would move through buildings unexpectedly.
 <p align="center">
-  <img width="600" height="270" alt="Image of Game 2 Prototype, created by Base44. https://base44.com/" src="https://github.com/user-attachments/assets/7393fff0-fa7e-4a41-a843-484eac95f7cc" />
+  <img width="600" height="270" alt="Image of Game 2 Prototype, created by Base44. https://base44.com/" src="{static}/images/issue4-images/tomhendriksimpactimg7" />
 </p>
 <p align="center"> 
 <sub> (Image of Game 2 Prototype, which shows a 3D version of the game. This version had problems understanding the rules of the environment. Image screenshotted from Base44. https://base44.com/ https://base44.com/) </sub>
@@ -180,7 +180,7 @@ One thing I discovered is that game promotion often happens behind the scenes on
 
 In terms of the playability, users typically gave positive feedback for the games. This was especially true with Game 3, as I began to understand how to properly build a challenging yet playable game that educates users effectively. 
 <p align="center">
-<img width="700" height="200" alt="Review of Game 3 from a user from Play2Review. https://play2review.com/" src="https://github.com/user-attachments/assets/a269da6b-625b-458d-ba5b-c84c84baef3b" />
+<img width="700" height="200" alt="Review of Game 3 from a user from Play2Review. https://play2review.com/" src="{static}/images/issue4-images/tomhendriksimpactimg8" />
 </p>
 <p align="center"> 
 <sub> (Review of Game 3 from a user from Play2Review. The user was very satisfied with the game, and gave a reasonable critique of it. Review from https://play2review.com/) </sub>
@@ -220,7 +220,7 @@ I found that many people actually encouraged me to share my games on their platf
 
 While building my games, I had some disturbing, almost demonic-like images happen that likely wouldn’t appear on a platform like ChatGPT. Part of this could be because text-based AI sometimes says “cannot respond” or returns nonspecific results, whereas the AI game platform will generate a result no matter what.    
 <p align="center">
-<img width="500" height="230" alt="One of the Creepy Prototypes from Game 3, created by Base44. https://base44.com/" src="https://github.com/user-attachments/assets/0e2490bc-7a8a-470a-ba4f-078fa3416a6b" />
+<img width="500" height="230" alt="One of the Creepy Prototypes from Game 3, created by Base44. https://base44.com/" src="{static}/images/issue4-images/tomhendriksimpactimg9" />
 </p>
 <p align="center">
 <sub>(One of the creepy prototypes from Game 3. Base44 likely misunderstood what the game was supposed to be about. Image screenshotted from Base44. https://base44.com/) </sub>
@@ -245,7 +245,7 @@ Play2Review. "Game Intelligence Platform." Play2Review, 2026. https://play2revie
 
 Shlomo, Maor. “Build Apps with AI in Minutes.” Base44, 2026. https://base44.com/.
 
-Tally Forms. “100+ Free Online Form Templates: Fully Customizable: Tally.” Tally, 2026. tally.so/templates. 
+Tally Forms. “100+ Free Online Form Templates: Fully Customizable: Tally.” Tally, 2026. [tally.so/templates.](tally.so/templates.) 
 
 ## Relevant Reference Used in Hyperlinked Documents
 ***Although these sources aren't included in this article, they helped build the games.***
