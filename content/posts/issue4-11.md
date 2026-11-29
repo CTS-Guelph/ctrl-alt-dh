@@ -2,12 +2,13 @@
 Title: "Social Media & Youth: The Well-Being of the SELF"
 Date: 2026-10-13
 Issue: Issue 4
-Citation: Logan, Rebecca. "Social Media & Youth: The Well-Being of the SELF", CTS Portfolio, 2023. https://sites.google.com/view/ctsportfolio/cts-1000/final-project
+Citation: Logan, Rebecca. "Social Media & Youth - The Well-Being of the SELF", CTS Portfolio, 2023. https://sites.google.com/view/ctsportfolio/cts-1000/final-project
 Tags: Identity & Personal Experience, Mental Health & Wellness, Articles & Essays
 Authors: Rebecca Logan 
 Bio: Rebecca Logan is an undergraduate student at the University of Guelph studying Culture and Technology Studies and Sociology. She is interested in how technology shapes people and society, how society changes over time, and how we learn to navigate an increasingly digital world. Outside of school, she enjoys spending time with friends and family, travelling, and staying active.
 Abstract: Social Media & Youth and The Well-Being of the Self is a web essay that explores the impact of social media on youth, with a particular focus on identity and mental well-being. Written around the keyword Identity, the article looks at the relationship between the digital self and the actual self, as well as how social media can influence the way young people see themselves. I chose this topic because it is something I find personally interesting and felt there were many different aspects worth exploring. I chose the web essay format because it allowed me to explore the topic in depth. However, one of my biggest challenges was adjusting to a less formal and more creative style of writing. I am more comfortable with traditional, structured essays, so I found myself approaching the web essay in a similar way rather than fully experimenting with the format. If I were to develop the submission further, I would like to make it more interactive and creative. The article connects to the theme Navigating Digital Anxieties by exploring some of the pressures social media can create around identity, self-image, comparison, and mental well-being. It considers how online experiences can influence the way youth understand themselves both online and offline.
 ---
+<!--- Couldn't use a colon in the citation or else mark down freaks out ---!>
 
 ## The Digital Self vs. The Actual Self
 
