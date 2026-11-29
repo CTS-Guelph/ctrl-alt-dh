@@ -4,10 +4,13 @@ Slug: issue-4
 Summary: Issue 04 Index
 Category: issues
 
-<div style="display: flex; gap: 10px;">
-	<img src="{static}/images/cover-issue4-1.webp" style="width: 50%;" alt="Issue Cover by Georgia Benjamin and Ryann Beachli"/>
-	<img src="{static}/images/cover-issue4-2.webp" style="width: 50%;" alt="Issue Cover by Georgia Benjamin and Ryann Beachli"/>
+<!-- The cover of our issue-->
+<div class="index-cover">
+<figure>
+<img src="{static}/images/cover-issue4.webp">
+</figure>
 </div>
+
 
 <div class="article">
     <div class="container">
@@ -114,7 +117,7 @@ Category: issues
 
         <div class="text">
             <h3>
-                <a href="{filename}/posts/issue5-6.md">
+                <a href="{filename}/posts/issue3-1.md">
                     Thousands of Steps to Fulfillment
                 </a>
             </h3>
@@ -176,7 +179,7 @@ Category: issues
                 </a>
             </h3>
             <p>Madalyn D'Andrea</p>
-            <p>A Critical Post on Tarleton Gillespie's 'The politics of platforms' discusses the disproportionate power that is placed upon the general public by big tech figureheads like YouTube and Google. While sites typically run by smaller independant teams constantly struggle to manage their site due to lack of funding or possible copyrighted material. The fear and worries that smaller creators face, whether they are running a website or are a content creator are pushed into the troubles of navigating the perpetual, ever changing climate that is the internet "governed" by mega corporations.</p>
+            <p>lorem ipsum dolor sit amet consectetur adipiscing elit anim quo expedita enim dignissimos non ut sit occaecat et at veniam nulla quod tempore molestias et laborum ullamco tempor fugiat dignissimos omnis tempor sint nulla quas aliquip sunt in sed cupidatat ex id non consectetur dolor est reprehenderit quo officia mollit </p>
         </div>
     </div>
 </div>
@@ -214,7 +217,7 @@ Category: issues
                 </a>
             </h3>
             <p>Rebecca Logan</p>
-            <p>Social Media & Youth and The Well-Being of the Self is a web essay that explores the impact of social media on youth, with a particular focus on identity and mental well-being. Written around the keyword Identity, the article looks at the relationship between the digital self and the actual self, as well as how social media can influence the way young people see themselves. I chose this topic because it is something I find personally interesting and felt there were many different aspects worth exploring. I chose the web essay format because it allowed me to explore the topic in depth. However, one of my biggest challenges was adjusting to a less formal and more creative style of writing. I am more comfortable with traditional, structured essays, so I found myself approaching the web essay in a similar way rather than fully experimenting with the format. If I were to develop the submission further, I would like to make it more interactive and creative. The article connects to the theme Navigating Digital Anxieties by exploring some of the pressures social media can create around identity, self-image, comparison, and mental well-being. It considers how online experiences can influence the way youth understand themselves both online and offline. </p>
+            <p>lorem ipsum dolor sit amet consectetur adipiscing elit anim quo expedita enim dignissimos non ut sit occaecat et at veniam nulla quod tempore molestias et laborum ullamco tempor fugiat dignissimos omnis tempor sint nulla quas aliquip sunt in sed cupidatat ex id non consectetur dolor est reprehenderit quo officia mollit </p>
         </div>
     </div>
 </div>
@@ -267,6 +270,25 @@ Category: issues
         <div class="text">
             <h3>
                 <a href="{filename}/posts/issue4-14.md">
+                    What are the Risks of Children and Adolescents Sharing Personal Information on Social Media Platforms? 
+                </a>
+            </h3>
+            <p>Thomas Hendriks</p>
+            <p>This project explores how external pressures and distractions influence cybersecurity decision-making. Three serious games were built using the A.I. platform Base44, while researching serious games, simulation-based design, cybersecurity, and human behaviour. Each game placed players in a cybersecurity scenario in which they had to deal with built-in distractions: Managing passwords while being distracted by the manager, identifying email scams while driving, and dealing with computer viruses while supervising a child. User feedback was collected to see how these pressures affect focus, memory, and decision-making. By combining cybersecurity education with simulated everyday distractions, this project looks into how the pressures of digital and physical environments can influence cybersecurity behaviour and contribute to the anxiety people experience in a digital world.</p>
+        </div>
+    </div>
+</div>
+
+<div class="article">
+    <div class="container">
+        <img class="article-image"
+		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
+		alt="Cover art drawn by Melissa Tuniewicz" 
+		style="width: 25%;"/>
+
+        <div class="text">
+            <h3>
+                <a href="{filename}/posts/issue4-14.md">
                     What Are the Risks of Children and Adolescents Sharing Personal Information on Social Media Platforms? 
                 </a>
             </h3>
@@ -299,12 +321,12 @@ Category: issues
     <div class="container">
         <img class="article-image"
 		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		alt="Cover art drawn by Melissa Tuniewicz"
 		style="width: 25%;"/>
 
         <div class="text">
             <h3>
-                <a href="{filename}/posts/issue3-1.md">
+                <a href="{filename}/posts/issue4-16.md">
                     Steam and Digital Surveillance: A Self-Portrait Collage
                 </a>
             </h3>
