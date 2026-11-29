@@ -1,7 +1,3 @@
-<!--- Important NOTES 
-1. I tried to use footnotes for the image descriptions, however, I would have to take it out of "p" - which is making them aligned how I want it to be with the image. So it made more sense for me not to use footnotes - especially since I don't have any quotes. 
-2. I understand at the beginning we were supposed to do "---" top and bottom of the metadata. I couldn't figure out how to separate the metadata from the main work, so I did it a different way, that I learned on Github Docs: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections
-UPDATED: Compared to my previous push, I now have an updated Metadata with a clear summary of my project, a more clear citation, a bio, and I did remove "Status: hidden" since only the text of that appears because of the way I collapse the metadata.--->
 
 <details>
 <summary>Click to View Metadata</summary>
