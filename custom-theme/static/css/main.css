@@ -725,7 +725,7 @@ img.left, figure.left, div.figure.align-left {
 }
 
 .site-info.contact {
-    flex: 2;
+    flex: 1;
 }
 
 @media screen and (max-width: 896px) {
