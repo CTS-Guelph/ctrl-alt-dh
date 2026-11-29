@@ -9,8 +9,6 @@ Bio: Thomas Hendriks is majoring in Culture and Technology Studies, with minors 
 Abstract: This project explores the risks associated with children and adolescents sharing personal information on social media platforms, including privacy violations, cyberbullying, and the unintended consequences of oversharing. Alongside an informational article, this project features an interactive game designed to engage players in realistic online situations where they must make decisions about what information to share, how to respond to unfamiliar users, and how to navigate potentially unsafe interactions. By combining informational content with scenario-based gameplay, the project seeks to encourage safer and responsible social media practices through interactive learning. 
 --- 
 
-# What are the risks of children and adolescents sharing personal information on social media platforms?
-
 <p align="center"> 
 <img width="700" height="325" alt="social-media-a-silent-killer-of-your-mental-health" src="{static}/images/issue4-images/hendriksThomasRisksImg1.webp" />
 </br>
@@ -25,7 +23,7 @@ Although technology has its advantages and disadvantages, almost every technolog
 
 To answer this question, I decided to create a ”Choose-Your-Own-Adventure” game that gives people an opportunity to experience what it might be like to face different forms of harassment as a teenager.
 
-### Link to Game: **https://sites.google.com/view/what-are-the-risks-youth-final/home**
+### Link to Game: [**https://sites.google.com/view/what-are-the-risks-youth-final/home**](https://sites.google.com/view/what-are-the-risks-youth-final/home)
 
 </br>
 <p align="center"> 
@@ -99,7 +97,7 @@ In one of my earlier blog posts about ethics, I wrote about the differences betw
 
 </br>
 <p align="center"> 
-<img width="2800" height="450" alt="Untitled design" src="{static}/images/issue4-images/hendriksThomasRisksImg8.webp" />
+<img style="width: 100%; height: auto;" alt="Untitled design" src="{static}/images/issue4-images/hendriksThomasRisksImg8.webp" />
 </br>
 <sub> (Connections made in Twine for the project. Each connection is an ethical choice that impacts the story.) </sub> 
 </p>
