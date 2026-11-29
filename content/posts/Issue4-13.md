@@ -1,27 +1,13 @@
-
-<details>
-<summary>Click to View Metadata</summary>
-
+---
 Title: The Impact of External Pressure on Cybersecurity Decision Making
-
-Date: 10-08-2026
-
-Author: Thomas Hendriks (Maxwellcoffee1)
-
+Date: 2026-11-28
 Issue: Issue 4
-
-Citation: Chicago 
-
-
-Citation: Hendriks, Thomas. "The Impact of External Pressure on Cybersecurity Decision Making." 2026, April 10. https://ctsstudentsite1.wordpress.com/2026/04/10/the-impact-of-external-pressure-on-cybersecurity-decision-making/
-
-Tags: Cybersecurity, Digital Anxiety, Human Behaviour, External Pressure, Decision-Making, Serious Games, Technology, Simulation
-
-Abstract: This project explores how external pressures and distractions influence cybersecurity decision-making. Three serious games were built using the A.I. platform Base44, while researching serious games, simulation-based design, cybersecurity, and human behaviour. Each game placed players in a cybersecurity scenario in which they had to deal with built-in distractions: Managing passwords while being distracted by the manager, identifying email scams while driving, and dealing with computer viruses while supervising a child. User feedback was collected to see how these pressures affect focus, memory, and decision-making. By combining cybersecurity education with simulated everyday distractions, this project looks into how the pressures of digital and physical environments can influence cybersecurity behaviour and contribute to the anxiety people experience in a digital world. 
-
+Citation: Hendriks, Thomas. "The Impact of External Pressure on Cybersecurity Decision Making." November 28, 2026. https://ctsstudentsite1.wordpress.com/2026/04/10/the-impact-of-external-pressure-on-cybersecurity-decision-making/
+Tags: Artifical-Intelligence, Education & Learning, Mental Health & Wellness, Interactive, Articles & Essays, Science & Innovation
+Author: Thomas Hendriks
 Bio: Thomas Hendriks is currently a fourth-year Culture and Technology Studies student with minors in Marketing and Project Management at the University of Guelph. He has a technology background as a teaching assistant for both Computer Science and Communications Technology in high school, and currently runs several gaming YouTube channels. Thomas has a particular interest in the relationship between technology, business, and people's everyday experiences. Click on this link to go to Thomas Hendriks's main portfolio page: https://ctsstudentsite1.wordpress.com/ 
-
-</details>
+Abstract: This project explores how external pressures and distractions influence cybersecurity decision-making. Three serious games were built using the A.I. platform Base44, while researching serious games, simulation-based design, cybersecurity, and human behaviour. Each game placed players in a cybersecurity scenario in which they had to deal with built-in distractions: Managing passwords while being distracted by the manager, identifying email scams while driving, and dealing with computer viruses while supervising a child. User feedback was collected to see how these pressures affect focus, memory, and decision-making. By combining cybersecurity education with simulated everyday distractions, this project looks into how the pressures of digital and physical environments can influence cybersecurity behaviour and contribute to the anxiety people experience in a digital world. 
+---
 
 # The Impact of External Pressure on Cybersecurity Decision Making
 ## Why This Topic? 
