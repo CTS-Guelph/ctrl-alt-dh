@@ -6,9 +6,9 @@ Category: submissions
 Authors: Alexis Metaireau, Conan Doyle
 Summary: Submissions guidelines for authors.
 
-<div class="redbox">
+<!---<div class="redbox">
 Author Guidelines are under review
-</div>
+</div> --->
 
 CTRL+ALT+DH publishes once per year. We will begin accepting submissions for the new issue in October 2026 through OJS (more information to come).Only manuscripts of sufficient quality that meet the aims and scope of CTRL+ALT+DH will be reviewed.
 
@@ -94,7 +94,7 @@ CTRL+ALT+DH has chosen to publish all work under the Creative Commons Attributio
 - **Attribution.** Readers must attribute the work in the manner specified by the author or licensor (but not in any way that suggests that the author endorses them or their use of the work).
 - **No Derivative Works.** Readers may not alter, transform, or build upon this work. However, terms of fair use apply and CTRL+ALT+DH interprets these terms liberally.
 
-Full detail of this and other licences may be found here.
+Full detail of this and other licences may be found [here](https://creativecommons.org/version4/).
 
 Authors may request their work be published under a different licence. Requests should be made in writing and included as an appendix to their submission, as per submission guidelines.
 
