@@ -115,7 +115,7 @@ Category: issues
 
         <div class="text">
             <h3>
-                <a href="{filename}/posts/issue3-1.md">
+                <a href="{filename}/posts/issue4-6.md">
                     Thousands of Steps to Fulfillment
                 </a>
             </h3>
