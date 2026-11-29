@@ -27,5 +27,6 @@ The way objects are encoded in a digital database can shape the way that the obj
 </br>
 <sub> (Drawing of Girl in black and white with cloud of scrambled lines above her head. She has a tear rolling down her face.)
 
-# Works Cited
+</br>
+### References
 Mayo Clinic. 2023. “Obsessive-Compulsive Disorder (OCD).” Mayo Clinic. December 21, 2023. 
