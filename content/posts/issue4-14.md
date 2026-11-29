@@ -25,11 +25,11 @@ Although technology has its advantages and disadvantages, almost every technolog
 
 To answer this question, I decided to create a ”Choose-Your-Own-Adventure” game that gives people an opportunity to experience what it might be like to face different forms of harassment as a teenager.
 
-### Link to Game: **https://sites.google.com/view/what-are-the-risks-youth-final/home**
+### Link to Game: [**https://sites.google.com/view/what-are-the-risks-youth-final/home**](https://sites.google.com/view/what-are-the-risks-youth-final/home)
 
 </br>
 <p align="center"> 
-<img width="700" height="368" alt="screenshot-2026-11-26-004157" src="{static}/images/issue4-images/hendriksThomasRisksImg2.webp" />
+<img width="900" height="450" alt="screenshot-2026-11-26-004157" src="{static}/images/issue4-images/hendriksThomasRisksImg2.webp" />
 </br>
 <sub> (Full connections made in the project within Twine) </sub> 
 </p>
@@ -50,7 +50,7 @@ While researching, a common term that came up was FOMO (fear of missing out). Th
 
 </br>
 <p align="center"> 
-<img width="560" height="373" alt="4333886 DlsHFNIW_Z2rypj7" src="{static}/images/issue4-images/hendriksThomasRisksImg4.webp" />
+<img width="670" height="450" alt="4333886 DlsHFNIW_Z2rypj7" src="{static}/images/issue4-images/hendriksThomasRisksImg4.webp" />
 </br>
 <sub> (Person looking on phone with multiple icons and emojis around them coming from the phone. Image source: "Who really makes you happiest? How to track your Social Life and Mood to get useful insights" by James on Bearable. https://bearable.app/who-really-makes-you-happiest-how-to-track-your-social-life-and-mood-to-get-useful-insights/) </sub> 
 </p>
@@ -60,7 +60,7 @@ After getting more familiar with these topics, I wasn’t sure how to conclude t
 
 </br>
 <p align="center"> 
-<img width="480" height="360" alt="c89ad2f4-92b4-41b3-9e85-bc68c4e3d6cb" src="{static}/images/issue4-images/hendriksThomasRisksImg5.webp" />
+<img width="580" height="460" alt="c89ad2f4-92b4-41b3-9e85-bc68c4e3d6cb" src="{static}/images/issue4-images/hendriksThomasRisksImg5.webp" />
 </br>
 <sub> (Phone saying “I hate you”. On top of the image it says “Save the Evidence – ID someone bully you online save it and show the message to an adult.” Image source: Slide 3 of "Cyber Bullying" presentation by nawalkkadhim via Haiku Deck (https://www.haikudeck.com/cyber-bullying%E2%80%93education-presentation-QdSL1CpAc7#slide3)) </sub> 
 </p>
@@ -70,7 +70,7 @@ Another risk involves the relationship between children and their parents. Altho
 
 </br>
 <p align="center"> 
-<img width="640" height="360" alt="0160003-9958-parents-watching-kid-online-1280x720-v1-2" src="{static}/images/issue4-images/hendriksThomasRisksImg6.webp" />
+<img width="800" height="410" alt="0160003-9958-parents-watching-kid-online-1280x720-v1-2" src="{static}/images/issue4-images/hendriksThomasRisksImg6.webp" />
 </br>
 <sub> (Parents behind a child who is on a couch, watching the child be on a computer. Image source: "Balancing Trust and Safety: How Parents Can Monitor Their Teen's Digital Activtiy," Verizon. https://www.verizon.com/about/parenting/balancing-trust-and-safety-how-parents-can-monitor-their-teens-digital-activity) </sub> 
 </p>
@@ -89,7 +89,7 @@ One example of how I applied this concept in my game was through Sarah Holton’
 
 </br>
 <p align="center"> 
-<img width="589" height="295" alt="1_cCLlCKEVc-0ogNhw8rKzbQ" src="{static}/images/issue4-images/hendriksThomasRisksImg7.webp" />
+<img width="750" height="360" alt="1_cCLlCKEVc-0ogNhw8rKzbQ" src="{static}/images/issue4-images/hendriksThomasRisksImg7.webp" />
 </br>
 <sub> (Comic-looking image of a person yelling towards a phone, with symbols next to them implying they are swearing. Image Source: From Jodie Shaw in the article "The Business of Anger" https://medium.com/@jodiemshaw/the-business-of-anger-7292b9fa355e) </sub> 
 </p>
@@ -99,7 +99,7 @@ In one of my earlier blog posts about ethics, I wrote about the differences betw
 
 </br>
 <p align="center"> 
-<img width="2800" height="450" alt="Untitled design" src="{static}/images/issue4-images/hendriksThomasRisksImg8.webp" />
+<img style="width: 100%; height: auto;" alt="Untitled design" src="{static}/images/issue4-images/hendriksThomasRisksImg8.webp" />
 </br>
 <sub> (Connections made in Twine for the project. Each connection is an ethical choice that impacts the story.) </sub> 
 </p>
@@ -127,7 +127,7 @@ When building my first Choose Your Own Adventure scenario, I had a plan in mind 
 
 </br>
 <p align="center"> 
-<img width="900" height="400" alt="Untitled design (1)" src="{static}/images/issue4-images/hendriksThomasRisksImg10.webp" />
+<img style="width: 100%; height: auto;" alt="Untitled design (1)" src="{static}/images/issue4-images/hendriksThomasRisksImg10.webp" />
 </br>
 <sub> (The basic organization done on paper for creating Sarah Holtons paths in the game.) </sub> 
 </p>
@@ -137,7 +137,7 @@ My second Choose-Your-Own-Adventure scenario focused on Riley Merrick. I followe
 
 </br>
 <p align="center"> 
-<img width="900" height="400" alt="Untitled design (2)" src="{static}/images/issue4-images/hendriksThomasRisksImg11.webp" />
+<img style="width: 100%; height: auto;" alt="Untitled design (2)" src="{static}/images/issue4-images/hendriksThomasRisksImg11.webp" />
 </br>
 <sub> (The basic organization done on paper for creating Riley Merrick paths in the game) </sub> 
 </p>
