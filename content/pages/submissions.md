@@ -13,9 +13,6 @@ Author Guidelines are under review
 CTRL+ALT+DH publishes once per year. We will begin accepting submissions for the new issue in October 2026 through OJS (more information to come).Only manuscripts of sufficient quality that meet the aims and scope of CTRL+ALT+DH will be reviewed.
 
 
-Submit your work through the **[CTRL+ALT+DH submission portal](https://journal.lib.uoguelph.ca/index.php/CTRLJ)**.
-
-
 ## 1. What Do We Publish?
 
 ### 1.1 Aims & Scope
