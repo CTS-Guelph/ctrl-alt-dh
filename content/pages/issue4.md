@@ -1,8 +1,9 @@
 Title: Issue 4: A Byte of Creativity
 Date: 2026-11-22
-Slug: issue-4
+save_as: index.html 
 Summary: Issue 04 Index
 Category: issues
+
 
 <div style="display: flex; gap: 10px;">
 	<img src="{static}/images/cover-issue4-1.webp" style="width: 50%;" alt="Issue Cover by Georgia Benjamin and Ryann Beachli"/>
@@ -13,8 +14,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/coleAlexisIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -32,8 +33,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/benkelaiAmirIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -51,8 +52,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/cullenAudreyIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -70,8 +71,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/royDawsonIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -90,8 +91,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/worthEllaIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -109,8 +110,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/bhatiaHarmeenIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -128,8 +129,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/hunter-buffingtonJackIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -147,8 +148,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/rollinJakeIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -166,8 +167,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/issueIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -185,8 +186,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/issueIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -204,8 +205,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/loganRebeccaIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -223,8 +224,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/coleSierraIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -242,8 +243,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/hendriksThomasIcon2.webpp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -261,8 +262,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/hendriksThomasIcon1.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -280,27 +281,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
-		style="width: 25%;"/>
-
-        <div class="text">
-            <h3>
-                <a href="{filename}/posts/issue4-14.md">
-                    What Are the Risks of Children and Adolescents Sharing Personal Information on Social Media Platforms? 
-                </a>
-            </h3>
-            <p>Thomas Hendriks</p>
-            <p></p>
-        </div>
-    </div>
-</div>
-
-<div class="article">
-    <div class="container">
-        <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz" 
+		src="{static}/images/issue4-images/icons/bergenTomIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
@@ -318,8 +300,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue3-images/subCoverArt-MelissaT.webp"
-		alt="Cover art drawn by Melissa Tuniewicz"
+		src="{static}/images/issue4-images/icons/issueIcon.webp"
+		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
         <div class="text">
