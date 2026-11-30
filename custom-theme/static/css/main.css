@@ -929,7 +929,7 @@ li:first-child .hentry, #content > .hentry {border: 0; margin: 0;}
 .article img {
     width: 150px;
     height: 150px;
-    object-fit: cover;
+    object-fit: contain;
 }
 
 .article .text {
