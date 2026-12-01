@@ -17,8 +17,8 @@ Abstract: This project explores the risks associated with children and adolescen
 <sub> (Graphic of a person clutching their head behind social media app icons beside text reading "Social Media a 'Silent Killer' of your Mental Health." Image source: "Social Media to Us" by Aeron on COMM106/ABPS2a. https://noreaboo.wordpress.com/2020/08/12/social-media-to-us/) </sub> 
 </p>
 
-## Introduction
-
+## Introduction 
+<!--- Hi --->
 Although technology has its advantages and disadvantages, almost every technological advancement comes with potential risks. In the case of social media, it has a particularly significant impact on children and adolescents. This is because they might not have the experience needed to protect themselves in an environment where others can watch them whenever they want to. So one big question I have begun to ask is –
 
 ***“What are the risks of children and adolescents sharing personal information on social media platforms?”***
