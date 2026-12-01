@@ -1,6 +1,6 @@
 Title: Issue 4: A Byte of Creativity
 Date: 2026-11-22
-save_as: index.html 
+save_as: index.html
 Summary: Issue 04 Index
 Category: issues
 
@@ -49,7 +49,7 @@ Category: issues
     </div>
 </div>
 
-<div class="article">
+<!-- <div class="article">
     <div class="container">
         <img class="article-image"
         src="{static}/images/issue4-images/icons/cullenAudreyIcon.webp"
@@ -66,7 +66,7 @@ Category: issues
             <p>lorem ipsum dolor sit amet consectetur adipiscing elit anim quo expedita enim dignissimos non ut sit occaecat et at veniam nulla quod tempore molestias et laborum ullamco tempor fugiat dignissimos omnis tempor sint nulla quas aliquip sunt in sed cupidatat ex id non consectetur dolor est reprehenderit quo officia mollit </p>
         </div>
     </div>
-</div>
+</div> -->
 
 <div class="article">
     <div class="container">
