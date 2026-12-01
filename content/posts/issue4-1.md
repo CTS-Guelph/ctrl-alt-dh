@@ -1,12 +1,12 @@
 ---
-Title: "Because You listen to Sleep Token"
+Title: Because You listen to Sleep Token
 Date: 2026-11-26
 Issue: Issue 4
 Citation: Cole, Alexis. "Because You Listen to Sleep Token." CTRL+ALT+DH, no. 4 (2026).
 Tags: Power & Surveillance, Media & Communication, Articles & Essays
 Authors: Alexis Cole
 Bio: Alexis is a Culture and Technology major and is intrested in combining creative design to digital media.
-Abstract: Because You Listen to Sleep Token explores the relationship between Spotify's algothimic systems and its users. This article looks at musical idenity and Spotifys recomendations. 
+Abstract: Because You Listen to Sleep Token explores the relationship between Spotify's algothimic systems and its users. This article looks at musical identity and Spotify's recomendations. 
 ---
 # Because You Listen to Sleep Token
 
