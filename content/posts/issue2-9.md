@@ -2,7 +2,7 @@ Title: The Social Media Effect: A Reflection on the Additional Part of our Daily
 Date: 2025-12-03 10:20
 Issue: Issue 2
 Citation: Hunter-Buffington, Jack. "The Social Media Effect: A Reflection on the Additional Part of our Daily Lives." Digital Dilemmas, special issue of Ctrl-Alt-DH, no. 2 (2025).
-Tags: game, social media, research-creation
+Tags: Interactive, Mental Health & Wellbeing, Media & Communication, Identity & Personal Experience
 Authors: Jack Hunter-Buffington
 Bio: Jack Hunter-Buffington also known as hbtheblogger. Sometimes cycling. Always creating. Staying curious, seeking adventure, and taking photos along the way. He's probably at your local thrift store... or drinking coffee... or both.
 Acknowledgements:

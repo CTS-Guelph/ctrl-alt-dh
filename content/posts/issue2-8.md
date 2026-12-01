@@ -2,7 +2,7 @@ Title: A Million Tomorrows: Playful Imaginings and Beautiful Futures
 Date: 2025-12-03 10:20
 Issue: Issue 2
 Citation: Mbetse, Kurhula. "A Million Tomorrows: Playful Imaginings and Beautiful Futures." Digital Dilemmas, special issue of Ctrl-Alt-DH, no. 2 (2025).
-Tags: poetry, research-creation
+Tags: Politics & Ethics, Design & Material Culture, Science & Innovation, Art & Image-Based
 Authors: Kurhula Mbetse
 Bio: Kurhula Mbetse is an undergraduate student at the University of Guelph, majoring in Culture and Technology Studies. Their developing academic interests lie in examining power systems and the role of imagination in building alternative futures.
 Acknowledgements:

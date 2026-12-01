@@ -2,7 +2,7 @@ Title: “Hey, it's been a while.” : The Spectacle of Wrongdoing and Recovery 
 Date: 2025-12-03 10:20
 Issue: Issue 2
 Citation: Ameresekere, Neluka, Susane Dang, Jingyi Long. "“Hey, it's been a while.” : The Spectacle of Wrongdoing and Recovery on YouTube." Digital Dilemmas, special issue of Ctrl-Alt-DH, no. 2 (2025).
-Tags: social media, YouTube, essay
+Tags: Power & Surveillance, Media & Communication, Videos, Interview
 Authors: Neluka Ameresekere, Susane Dang, Jingyi Long
 Bio: Susane (she/her), Jingyi (she/they), and Neluka (she/her) met at the University of Guelph while completing their undergraduate degrees in Culture and Technology Studies. Though each has their own individual research interests, they are bonded by their mutual fascination with internet pop culture and love for classic Barbie animated movies.
 Acknowledgements:
