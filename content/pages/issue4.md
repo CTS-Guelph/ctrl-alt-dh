@@ -14,9 +14,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/coleAlexisIcon.webp"
-		alt="Cover art drawn by Hailey Polster"
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/coleAlexisIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -33,9 +33,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/benkelaiAmirIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/benkelaiAmirIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -52,9 +52,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/cullenAudreyIcon.webp"
-		alt="Cover art drawn by Hailey Polster"
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/cullenAudreyIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -71,9 +71,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/royDawsonIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/royDawsonIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+    style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -91,9 +91,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/worthEllaIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/worthEllaIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -110,9 +110,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/bhatiaHarmeenIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/bhatiaHarmeenIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -129,9 +129,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/hunter-buffingtonJackIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/hunter-buffingtonJackIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -148,9 +148,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/rollinJakeIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/rollinJakeIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -167,9 +167,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/dandreaMadalynIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/dandreaMadalynIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -186,9 +186,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/frassonPaisleyIcon.webp"
-		alt="Cover art drawn by Hailey Polster"
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/frassonPaisleyIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -205,9 +205,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/loganRebeccaIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/loganRebeccaIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -224,9 +224,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/coleSierraIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/coleSierraIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -243,9 +243,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/hendriksThomasIcon2.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/hendriksThomasIcon2.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -262,9 +262,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/hendriksThomasIcon1.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/hendriksThomasIcon1.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -281,9 +281,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/bergenTomIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/bergenTomIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
@@ -300,9 +300,9 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/robertsonWilliamIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
-		style="width: 25%;"/>
+        src="{static}/images/issue4-images/icons/robertsonWilliamIcon.webp"
+        alt="Cover art drawn by Hailey Polster"
+        style="width: 25%;"/>
 
         <div class="text">
             <h3>
