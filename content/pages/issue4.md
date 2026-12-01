@@ -15,7 +15,7 @@ Category: issues
     <div class="container">
         <img class="article-image"
 		src="{static}/images/issue4-images/icons/coleAlexisIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
+		alt="Cover art drawn by Hailey Polster"
 		style="width: 25%;"/>
 
         <div class="text">
@@ -44,7 +44,7 @@ Category: issues
                 </a>
             </h3>
             <p>Amir Benkelai</p>
-            <p>lorem ipsum dolor sit amet consectetur adipiscing elit anim quo expedita enim dignissimos non ut sit occaecat et at veniam nulla quod tempore molestias et laborum ullamco tempor fugiat dignissimos omnis tempor sint nulla quas aliquip sunt in sed cupidatat ex id non consectetur dolor est reprehenderit quo officia mollit </p>
+            <p>This photograph collection aims to subvert the theme of digital anxiety through the non-digital by suggesting that with the increased reliance on computers, the work of humanities' students is lost, or turned invisible, turning into a series of browser tabs, which in of themselves act as distractions. Altogether, the photographs invite the viewers to think of what the volume or depth of humanities' students work is, or the 'do' of the humanities, as well as what it means to see a printed gathering compared to a series of tabs. An artist statement accompanies the collection. </p>
         </div>
     </div>
 </div>
@@ -53,7 +53,7 @@ Category: issues
     <div class="container">
         <img class="article-image"
 		src="{static}/images/issue4-images/icons/cullenAudreyIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
+		alt="Cover art drawn by Hailey Polster"
 		style="width: 25%;"/>
 
         <div class="text">
@@ -167,7 +167,7 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/issueIcon.webp"
+		src="{static}/images/issue4-images/icons/dandreaMadalynIcon.webp"
 		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
@@ -178,7 +178,7 @@ Category: issues
                 </a>
             </h3>
             <p>Madalyn D'Andrea</p>
-            <p>lorem ipsum dolor sit amet consectetur adipiscing elit anim quo expedita enim dignissimos non ut sit occaecat et at veniam nulla quod tempore molestias et laborum ullamco tempor fugiat dignissimos omnis tempor sint nulla quas aliquip sunt in sed cupidatat ex id non consectetur dolor est reprehenderit quo officia mollit </p>
+            <p> A Critical Post on Tarleton Gillespie's 'The politics of platforms' discusses the disproportionate power that is placed upon the general public by big tech figureheads like YouTube and Google. While sites typically run by smaller independant teams constantly struggle to manage their site due to lack of funding or possible copyrighted material. The fear and worries that smaller creators face, whether they are running a website or are a content creator are pushed into the troubles of navigating the perpetual, ever changing climate that is the internet "governed" by mega corporations. </p>
         </div>
     </div>
 </div>
@@ -186,8 +186,8 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/issueIcon.webp"
-		alt="Cover art drawn by Hailey Polster" 
+		src="{static}/images/issue4-images/icons/frassonPaisleyIcon.webp"
+		alt="Cover art drawn by Hailey Polster"
 		style="width: 25%;"/>
 
         <div class="text">
@@ -197,7 +197,7 @@ Category: issues
                 </a>
             </h3>
             <p>Paisley Frasson</p>
-            <p>lorem ipsum dolor sit amet consectetur adipiscing elit anim quo expedita enim dignissimos non ut sit occaecat et at veniam nulla quod tempore molestias et laborum ullamco tempor fugiat dignissimos omnis tempor sint nulla quas aliquip sunt in sed cupidatat ex id non consectetur dolor est reprehenderit quo officia mollit </p>
+            <p>This drawing was done for a class assignment — it was to go with an article on how humans had lost touch during the pandemic, "[Lost touch: how a year without hugs affects our mental health](https://www.theguardian.com/lifeandstyle/2021/jan/24/lost-touch-how-a-year-without-hugs-affects-our-mental-health)". To me, the drawing is about surrounding yourself with 'artificial affection,' which is a digital anxiety of mine — that artificial affection/connection will replace real-world connection through instant gratification loops found online. My fear is that, ultimately, these methods of connectivity won’t fully satisfy our human need for socialization and connection, but we will still lose physical connection and community with the people around us and plummet further into isolation. The artificial connection is represented by one of humans’ most readily simulated comfort objects: stuffed animals. </p>
         </div>
     </div>
 </div>
@@ -216,7 +216,7 @@ Category: issues
                 </a>
             </h3>
             <p>Rebecca Logan</p>
-            <p>lorem ipsum dolor sit amet consectetur adipiscing elit anim quo expedita enim dignissimos non ut sit occaecat et at veniam nulla quod tempore molestias et laborum ullamco tempor fugiat dignissimos omnis tempor sint nulla quas aliquip sunt in sed cupidatat ex id non consectetur dolor est reprehenderit quo officia mollit </p>
+            <p>Social Media & Youth and The Well-Being of the Self is a web essay that explores the impact of social media on youth, with a particular focus on identity and mental well-being. Written around the keyword Identity, the article looks at the relationship between the digital self and the actual self, as well as how social media can influence the way young people see themselves. I chose this topic because it is something I find personally interesting and felt there were many different aspects worth exploring. I chose the web essay format because it allowed me to explore the topic in depth. However, one of my biggest challenges was adjusting to a less formal and more creative style of writing. I am more comfortable with traditional, structured essays, so I found myself approaching the web essay in a similar way rather than fully experimenting with the format. If I were to develop the submission further, I would like to make it more interactive and creative. The article connects to the theme Navigating Digital Anxieties by exploring some of the pressures social media can create around identity, self-image, comparison, and mental well-being. It considers how online experiences can influence the way youth understand themselves both online and offline. </p>
         </div>
     </div>
 </div>
@@ -243,7 +243,7 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/hendriksThomasIcon2.webpp"
+		src="{static}/images/issue4-images/icons/hendriksThomasIcon2.webp"
 		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
@@ -300,7 +300,7 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-		src="{static}/images/issue4-images/icons/issueIcon.webp"
+		src="{static}/images/issue4-images/icons/robertsonWilliamIcon.webp"
 		alt="Cover art drawn by Hailey Polster" 
 		style="width: 25%;"/>
 
