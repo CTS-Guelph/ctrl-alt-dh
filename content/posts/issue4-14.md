@@ -27,8 +27,6 @@ To answer this question, I decided to create a ”Choose-Your-Own-Adventure” g
 
 
 # Link to Game: 
-</br>
-
 [**https://sites.google.com/view/what-are-the-risks-youth-final/home**](https://sites.google.com/view/what-are-the-risks-youth-final/home)
 
 
