@@ -1,5 +1,5 @@
 ---
-Title: "Social Media & Youth: The Well-Being of the SELF"
+Title: Social Media & Youth: The Well-Being of the SELF
 Date: 2026-10-13
 Issue: Issue 4
 Citation: Logan, Rebecca. "Social Media & Youth - The Well-Being of the SELF", CTS Portfolio, 2023. https://sites.google.com/view/ctsportfolio/cts-1000/final-project
@@ -83,7 +83,7 @@ sense of self (Psych Central 2014). As well, posting and viewing posts on social
     <img src="{static}/images/issue4-images/LoganRebeccaImg2.webp" alt="A phone screen with an hourglass timer " style="width: 100%; height: auto;">
     <h3 style="text-align: center;">Reduce Screen Time</h3>
     <figcaption>
-      <em>Figure 2. Shows how you can reduce screen time. Image <a href="https://tiltedcrownblog.tumblr.com/post/184200241007/how-does-social-media-affect-your-self-concept">Credits</a></em>
+      <em>Figure 2. Shows how you can reduce screen time. Image <a href="https://tiltedcrownblog.tumblr.com/post/184200241007/how-does-social-media-affect-your-self-concept">credits</a></em>
     </figcaption>
   </figure>
 
