@@ -20,7 +20,10 @@
     {% endfor %}
     </ol>
     {% if articles_page.has_other_pages() %}
-        {% include 'pagination.html' %}
+        <ol id="content" class="body">
+            <h2>Page Navigation</h2>
+            {% include 'pagination.html' %}
+        </ol>
     {% endif %}
 </section>
 {% endblock content %}
