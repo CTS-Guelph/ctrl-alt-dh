@@ -25,7 +25,8 @@ Although technology has its advantages and disadvantages, almost every technolog
 
 To answer this question, I decided to create a ”Choose-Your-Own-Adventure” game that gives people an opportunity to experience what it might be like to face different forms of harassment as a teenager.
 
-### Link to Game: [**https://sites.google.com/view/what-are-the-risks-youth-final/home**](https://sites.google.com/view/what-are-the-risks-youth-final/home)
+# Link to Game: 
+[**https://sites.google.com/view/what-are-the-risks-youth-final/home**](https://sites.google.com/view/what-are-the-risks-youth-final/home)
 
 </br>
 <p align="center"> 
