@@ -2,7 +2,7 @@ Title: To VC or Not to VC
 Date: 2025-12-03 10:20
 Issue: Issue 2
 Citation: Winnick, Samantha. "To VC or Not to VC." Digital Dilemmas, special issue of Ctrl-Alt-DH, no. 2 (2025).
-Tags: collage, zine, research-creation
+Tags: Interactive, Mental Health & Wellbeing, Media & Communication, Identity & Personal Experience
 Authors: Samantha Winnick
 Bio: Samantha Winnick (she/her) is a Culture and Technology Studies major with a Studio Art minor. She has spent the majority of her practice studying colour theory and visual aesthetics.
 Acknowledgements:

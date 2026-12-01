@@ -2,7 +2,7 @@ Title: Alive in Their Garden: A Virtual Exploration of Art, Identity, and Techno
 Date: 2025-12-03 10:20
 Issue: Issue 2
 Citation: El-Dajani, Sabine. "Alive in Their Garden: A Virtual Exploration of Art, Identity, and Technology." Digital Dilemmas, special issue of Ctrl-Alt-DH, no. 2 (2025).
-Tags: identity, blog
+Tags: Identity & Personal Experience, Art & Image-Based, Data & Mapping, Interactive
 Authors: Sabine El-Dajani
 Bio: I'm a third-year undergraduate student pursuing a Bachelor of Arts in Culture and Technology, passionate about exploring the intersection of media, marketing, and digital innovation. With a strong focus on leadership, content creation, and social media strategies, I bring creativity and analytical thinking to my projects. Whether designing engaging promotional campaigns or crafting thoughtful narratives, I aim to make a meaningful impact in the digital marketing landscape.
 Acknowledgements:
