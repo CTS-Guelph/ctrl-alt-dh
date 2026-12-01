@@ -2,7 +2,7 @@
 Title: "Because You listen to Sleep Token"
 Date: 2026-11-26
 Issue: Issue 4
-Citation: Cole, Alexis. "Because You Listen to Sleep Token." *CTRL+ALT+DH*, no. 4 (2026).
+Citation: Cole, Alexis. "Because You Listen to Sleep Token." CTRL+ALT+DH, no. 4 (2026).
 Tags: Power & Surveillance, Media & Communication, Articles & Essays
 Authors: Alexis Cole
 Bio: Alexis is a Culture and Technology major and is intrested in combining creative design to digital media.
@@ -11,7 +11,7 @@ Abstract: Because You Listen to Sleep Token explores the relationship between Sp
 # Because You Listen to Sleep Token
 
 <figure class="art-image">
-<Img src={static}/images/issue4-images/colealexismg1.webp"
+<Img src="{static}/images/issue4-images/colealexismg1.webp"
      alt="TBA">
 </figure>
 
@@ -29,11 +29,11 @@ Ultimately, this project reveals that power and algorithmic limitations drive da
 
 ## Process
 
-![Process image 2](/images/issue4/colealexismg2.webp)
+![Process image 2](/images/issue4-images/colealexismg2.webp)
 
-![Process image 3](/images/issue4/colealexismg3.webp)
+![Process image 3](/images/issue4-images/colealexismg3.webp)
 
-![Process image 4](/images/issue4/colealexismg4.webp)
+![Process image 4](/images/issue4-images/colealexismg4.webp)
 
 ---
 

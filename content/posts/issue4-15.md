@@ -2,7 +2,7 @@
 Title: "Control-Find: A Short Puzzle Game for New Gamers"
 Date: 2026-06-29
 Issue: Issue 4
-Citation: Bergen, Tom. "Control-Find: A Short Puzzle Game for New Gamers" *Navigating Digital Anxieties* 4, no. 4 (2026).
+Citation: Bergen, Tom. "Control-Find: A Short Puzzle Game for New Gamers." CTRL+ALT+DH, no. 4 (2026).
 Tags: Interactive, Identity & Personal Experience, Design & Material Culture, Education & Learning, Media & Communication
 Authors: Tom Bergen
 Bio: Tom Bergen (known online as TibTobTom) is a 3rd year student at the University of Guelph, majoring in Culture and Technology Studies and minoring in Creative Writing. He has a love for making creative stories and solutions and for finding new and unique ways to create the good for others when he can. Outside of school, he likes biking, tennis, and has a hyperfixation on indie-made shows, movies, and games. He also hopes that you, currently reading this, have a great day today. 

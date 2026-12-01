@@ -2,7 +2,7 @@
 Title: What do Humanities Students do, Anyways?
 Date: 2026-11-27
 Issue: Issue 4
-Citation: Benkelai, Amir. "What do Humanities Students do, Anyways?" *CTRL+ALT+DH*, no. 4 (2026). [https://cts-guelph.github.io/ctrl-alt-dh/what-do-humanities-students-do-anyways.html/](https://cts-guelph.github.io/ctrl-alt-dh/what-do-humanities-students-do-anyways.html/).
+Citation: Benkelai, Amir. "What do Humanities Students do, Anyways?" CTRL+ALT+DH, no. 4 (2026). [https://cts-guelph.github.io/ctrl-alt-dh/what-do-humanities-students-do-anyways.html/](https://cts-guelph.github.io/ctrl-alt-dh/what-do-humanities-students-do-anyways.html/).
 Tags: Identity & Personal Experience, Art & Image-Based
 Authors: Amir M. Benkelai
 Bio: Amir Benkelai (he/they) is a student at the University of Guelph double majoring in English and Culture & Technology Studies, BA, honours.
@@ -11,27 +11,27 @@ Abstract: This photograph collection aims to subvert the theme of digital anxiet
 # What do Humanities Students do, Anyways?
 
 <figure class="art-image">
-<Img src={static}/images/issue4-images/benkelaiAmir01.webp"
+<Img src="{static}/images/issue4-images/benkelaiAmir01.webp"
      alt="Image depicts a spread out stack of academic papers lying on a surface in a dimly lit room. The most prominently visible paper, from an article titled: WILL LIFE BE WORTH LIVING IN A WORLD WORK? contains countless circled and underlined words throughout.">
 </figure>
 
 <figure class="art-image">
-<Img src={static}/images/issue4-images/benkelaiAmir02.webp"
+<Img src="{static}/images/issue4-images/benkelaiAmir02.webp"
      alt="Image depicts even more papers strewn about, this time with a binder attempting to connect some of them. More notes and comments mark each page, with some being photocopies of old plays, and others being more study homework.">
 </figure>
 
 <figure class="art-image">
-<Img src={static}/images/issue4-images/benkelaiAmir03.webp"
+<Img src="{static}/images/issue4-images/benkelaiAmir03.webp"
      alt="The papers are shown again, this time from a different angle than the previous two shots, highlighting even more entries. Some are about museum management, others are about topics like: *Modernist Collectivism.*">
 </figure>
 
 <figure class="art-image">
-<Img src={static}/images/issue4-images/benkelaiAmir04.webp"
+<Img src="{static}/images/issue4-images/benkelaiAmir04.webp"
      alt="Image #4: This time, multiple full binders are shown. The papers are smaller in view but still drown out all view of the actual surface they are all placed upon. Most papers are flipped sideways or upside down.">
 </figure>
 
 <figure class="art-image">
-<Img src={static}/images/issue4-images/benkelaiAmir05.webp"
+<Img src="{static}/images/issue4-images/benkelaiAmir05.webp"
      alt="Image #5: The papers are so vast and full of notes that they drown out each other. The contents of each paper are barely legible. Old tests, essays, and class readings are shown.">
 </figure>
 
