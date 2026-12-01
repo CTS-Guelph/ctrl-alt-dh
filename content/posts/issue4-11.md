@@ -107,40 +107,39 @@ sense of self (Psych Central 2014). As well, posting and viewing posts on social
 
 ## Bibliography
 
-Attrill-Smith, Alison, Chris Fullwood, Melanie Keep, and Daria J. Kuss, eds. 2018. The Oxford Handbook of Cyberpsychology. Oxford University Press. 
-https://doi.org/10.1093/oxfordhb/9780198812746.001.0001. 
+Attrill-Smith, Alison, Chris Fullwood, Melanie Keep, and Daria J. Kuss, eds. 2018. The Oxford Handbook of Cyberpsychology. Oxford University Press.
+[https://doi.org/10.1093/oxfordhb/9780198812746.001.0001](https://doi.org/10.1093/oxfordhb/9780198812746.001.0001).
 
-Bueken, F. V. D. 2016. “Media’s Effects on Developing Self-Identity.” Trails Carolina, July 28. https://trailscarolina.com/blog/medias-effects-developing-self-identity/. 
+Bueken, F. V. D. 2016. “Media’s Effects on Developing Self-Identity.” Trails Carolina, July 28. [https://trailscarolina.com/blog/medias-effects-developing-self-identity/](https://trailscarolina.com/blog/medias-effects-developing-self-identity/).
 
-“How Social Media Affects Our Self-Perception.” 2014. Psych Central, March 14. https://psychcentral.com/blog/how-social-media-affects-our-self-perception#2. 
+“How Social Media Affects Our Self-Perception.” 2014. Psych Central, March 14. [https://psychcentral.com/blog/how-social-media-affects-our-self-perception#2](https://psychcentral.com/blog/how-social-media-affects-our-self-perception#2).
 
-Lai, F., L. Wang, J. Zhang, S. Shan, J. Chen, and L. Tian. 2023. “Relationship between Social Media Use and Social Anxiety in College Students: Mediation Effect of Communication Capacity.” International Journal of Environmental Research and Public Health 20 (4): 3657. https://doi.org/10.3390/ijerph20043657. 
+Lai, F., L. Wang, J. Zhang, S. Shan, J. Chen, and L. Tian. 2023. “Relationship between Social Media Use and Social Anxiety in College Students: Mediation Effect of Communication Capacity.” International Journal of Environmental Research and Public Health 20 (4): 3657. [https://doi.org/10.3390/ijerph20043657](https://doi.org/10.3390/ijerph20043657).
 
-Schimmele, Christoph, Jonathan Fonberg, and Grant Schellenberg. 2021. “Canadians’ Assessments of Social Media in Their Lives.” Economic and Social Reports, March 24. Statistics Canada. https://doi.org/10.25318/36280001202100300004-eng. 
+Schimmele, Christoph, Jonathan Fonberg, and Grant Schellenberg. 2021. “Canadians’ Assessments of Social Media in Their Lives.” Economic and Social Reports, March 24. Statistics Canada. [https://doi.org/10.25318/36280001202100300004-eng](https://doi.org/10.25318/36280001202100300004-eng).
 
 
 ## Work Consulted
 
-Child Mind Institute. 2023. “How Using Social Media Affects Teenagers.” August 10. https://childmind.org/article/how-using-social-media-affects-teenagers/.
+Child Mind Institute. 2023. “How Using Social Media Affects Teenagers.” August 10. [https://childmind.org/article/how-using-social-media-affects-teenagers/](https://childmind.org/article/how-using-social-media-affects-teenagers/).
 
-“Identity.” 2023. Oxford English Dictionary. https://www.oed.com/?tl=true. 
+“Identity.” 2023. Oxford English Dictionary. [https://www.oed.com/?tl=true](ttps://www.oed.com/?tl=true).
 
-Understanding the Self—The Digital Self. n.d. Studocu. 
-https://www.studocu.com/ph/document/central-mindanao-university/understanding-the-s elf/understanding-the-self-the-digital-self/30258699. 
+Understanding the Self—The Digital Self. n.d. Studocu.
+[https://www.studocu.com/ph/document/central-mindanao-university/understanding-the-s elf/understanding-the-self-the-digital-self/30258699](https://www.studocu.com/ph/document/central-mindanao-university/understanding-the-self/understanding-the-self-the-digital-self/30258699?sid=f6bb41e3-4ace-4880-8cc8-210c04a5e7621796160519).
 
 ## Image Credits
 
-BostonGlobe.com. 2015. “Going Outside Appears to Offer Plenty of Upside.” BostonGlobe.Com, The Boston Globe, April 10. 
-https://www.bostonglobe.com/lifestyle/style/2015/04/10/deepbreath/UOWTjEkUUQtYm Pf4E4PcHK/story.html. 
+BostonGlobe.com. 2015. “Going Outside Appears to Offer Plenty of Upside.” BostonGlobe.Com, The Boston Globe, April 10.
+[https://www.bostonglobe.com/lifestyle/style/2015/04/10/deepbreath/UOWTjEkUUQtYm Pf4E4PcHK/story.html](https://www.bostonglobe.com/lifestyle/style/2015/04/10/deepbreath/UOWTjEkUUQtYm%20Pf4E4PcHK/story.html).
 
-Caterina. n.d. “Coffee and Friends Illustration.” Pinterest. 
-https://id.pinterest.com/pin/512777107688976675/. 
+Caterina. n.d. “Coffee and Friends Illustration.” Pinterest.
+[https://id.pinterest.com/pin/512777107688976675/](https://id.pinterest.com/pin/512777107688976675/).
 
-Natalie. 2019. “How Does Social Media Affect Your Self-Concept, Identity and Body Image?” Tilted Crown. 
-https://tiltedcrownblog.tumblr.com/post/184200241007/how-does-social-media-affect-yo ur-self-concept. 
+Natalie. 2019. “How Does Social Media Affect Your Self-Concept, Identity and Body Image?” Tilted Crown.
+[https://tiltedcrownblog.tumblr.com/post/184200241007/how-does-social-media-affect-yo ur-self-concept](https://tiltedcrownblog.tumblr.com/post/184200241007/how-does-social-media-affect-your-self-concept).
 
-Popish, Hannah. 2021. “Social 
-Media Melts Our Brains.” The Skier Scribbler, November 30. https://skierscribbler.com/10634/ae/comic-2/. 
+Popish, Hannah. 2021. “Social Media Melts Our Brains.” The Skier Scribbler, November 30. [https://skierscribbler.com/10634/ae/comic-2/](https://skierscribbler.com/10634/ae/comic-2/).
 
-Thomas, Ceinwen. 2022. “16 Best Ways to Reduce Screen Time | ExpressVPN Blog.” Home of Internet Privacy, September 14. 
-https://www.expressvpn.com/blog/ways-to-reduce-or-limit-your-screen-time/.
+Thomas, Ceinwen. 2022. “16 Best Ways to Reduce Screen Time | ExpressVPN Blog.” Home of Internet Privacy, September 14.
+[https://www.expressvpn.com/blog/ways-to-reduce-or-limit-your-screen-time/](https://www.expressvpn.com/blog/ways-to-reduce-or-limit-your-screen-time/).
