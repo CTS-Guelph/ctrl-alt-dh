@@ -69,9 +69,15 @@ MENUITEMS = [
     #     ('Issue 2: Digital Dilemmas', '/issue-2.html'),
 	# 	('Issue 3: A Byte of Creativity', '/issue-3.html')
     # ]),
-    ('Guidelines', '/guidelines.html'),
+    ('Guidelines', [
+        ('Submission Guidelines','/guidelines.html'),
+        ('Conflict of interest policy','/coi-policy.html'),
+    ]),
     #('News', '/category/news.html'),
-    ('About Us', '/about-us.html'),
+    ('About Us', [
+        ('About Us', '/about-us.html'),
+        ('Past Teams', '/pastTeams.html')
+    ]),
 ]
 
 
