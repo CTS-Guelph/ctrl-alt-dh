@@ -9,7 +9,7 @@ Bio: Jack Hunter-Buffington, also known as hbtheblogger. A 5th Year CTS Major in
 Abstract: This data project quantifies and qualitatively displays a reflection of my Instagram interactions, and it is limited only to how I perceive and act on the app. In my Twine game, I recorded manual statistics from 5, 20-minute interactions with my Instagram Explore page. By quantifying my data and visualizing aspects of how my information informs future content that is shown to me; this counter-surveillance project has been a positive reflection for me to be conscious of how I manage my life on the platform and better understand its ability to cater to my interests and my awareness of its addictive nature.
 ---
 
-Check out the game: https://hbtheblogger.itch.io/hbtheblogger-topsecret 
+Check out the game: [https://hbtheblogger.itch.io/hbtheblogger-topsecret](https://hbtheblogger.itch.io/hbtheblogger-topsecret )
 
 hbtheblogger
 
