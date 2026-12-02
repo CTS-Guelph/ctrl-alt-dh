@@ -10,6 +10,11 @@ Category: issues
 	<img src="{static}/images/cover-issue4-2.webp" style="width: 50%;" alt="Issue Cover by Georgia Benjamin and Ryann Beachli"/>
 </div>
 
+<div class="article">
+<h3><a href="{filename}/posts/issue4-0.md">Editorial</a></h3>
+<p>Leah Gervais</p>
+</div>
+
 
 <div class="article">
     <div class="container">
@@ -48,25 +53,6 @@ Category: issues
         </div>
     </div>
 </div>
-
-<!-- <div class="article">
-    <div class="container">
-        <img class="article-image"
-        src="{static}/images/issue4-images/icons/cullenAudreyIcon.webp"
-        alt="Cover art drawn by Hailey Polster"
-        style="width: 25%;"/>
-
-        <div class="text">
-            <h3>
-                <a href="{filename}/posts/issue4-3.md">
-                    Aperture of the Soul : A Short Narrative
-                </a>
-            </h3>
-            <p>Audrey Cullen</p>
-            <p>lorem ipsum dolor sit amet consectetur adipiscing elit anim quo expedita enim dignissimos non ut sit occaecat et at veniam nulla quod tempore molestias et laborum ullamco tempor fugiat dignissimos omnis tempor sint nulla quas aliquip sunt in sed cupidatat ex id non consectetur dolor est reprehenderit quo officia mollit </p>
-        </div>
-    </div>
-</div> -->
 
 <div class="article">
     <div class="container">
