@@ -1,5 +1,5 @@
 ---
-Title: "Thousands of Steps to Fulfillment"
+Title: Thousands of Steps to Fulfillment
 Date: 2026-11-28 11:55
 Issue: Issue 4
 Citation: Harmeen Bhatia, *Thousands of Steps to Fulfillment*, 2026, digital illustration.

@@ -1,5 +1,5 @@
 ---
-Title: "Editorial Introduction: Navigating Digital Anxieties"
+Title: Editorial Introduction: Navigating Digital Anxieties
 Date: 2026-12-03
 Issue: Issue 4
 How to cite: 'Gervais, Leah. "Editorial Introduction: Navigating Digital Anxieties." In “Navigating Digital Humanities,” special issue of Ctrl-Alt-DH, no. 4 (2026).'
