@@ -1,5 +1,5 @@
 ---
-Title: "Because You listen to Sleep Token"
+Title: Because You listen to Sleep Token
 Date: 2026-11-26
 Issue: Issue 4
 Citation: Cole, Alexis. "Because You Listen to Sleep Token." CTRL+ALT+DH, no. 4 (2026).
