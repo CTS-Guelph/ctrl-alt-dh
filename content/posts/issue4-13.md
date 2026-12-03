@@ -10,6 +10,31 @@ Abstract: This project explores how external pressures and distractions influenc
 ---
 
 # The Impact of External Pressure on Cybersecurity Decision Making
+## Final Project Games
+
+<p align="center"> 
+<img width="1000" height="220" alt="Screenshot of all the different game logos, created by Base44. https://base44.com/" src="{static}/images/issue4-images/tomhendriksimpactimg2.webp" />
+</p>
+<!---Copilot helped me center the chart *November 28, 2026 - not during the markdown assignment--->
+
+<style>
+table {
+  margin: 0 auto;
+}
+</style>
+
+|Cyber Breach - Game 1|Fireway Freeway - Game 2|Virus Oversight - Game 3|Shield Your Password - Game 1 2.0|
+| --- | --- | --- | --- |
+| [https://cyber-breach-2b3772f3.base44.app/](https://cyber-breach-2b3772f3.base44.app/) | [https://meticulous-fireway-drive-safe.base44.app/](https://meticulous-fireway-drive-safe.base44.app/) | [https://watch-cyber-guard.base44.app/](https://watch-cyber-guard.base44.app/) | [https://independent-mind-guard-play.base44.app/](https://independent-mind-guard-play.base44.app/) |
+
+
+<p align="center"> 
+<sub> (Links and images to each of the final games developed in this project, which take you to a Base44 A.I. platform. Each link and image is inline with the game labelled above it. Games created by and screenshotted from Base44. https://base44.com/) </sub>
+</p>
+
+<!--- I added a table with links to be inline with my game logos (Styling/Links & Citations Requirement). Although I would prefer the games to be imbedded into this page, I think Markdown can't do it. ---> 
+
+
 ## Why This Topic? 
 I became very interested in this topic after having a conversation with my brother-in-law about a cybersecurity incident that happened at his workplace. He described how an employee had clicked on a phishing link and was required to complete training, and the incident was documented in their employee file. However, the employee argued that they were dealing with significant external distractions at the time and this created a debate among IT staff and management about whether the incident should be forgiven. This conversation made me interested in exploring how external human factors influence decision-making in situations where cybersecurity awareness is necessary. 
 
@@ -41,30 +66,6 @@ This poster encompasses the whole project by looking at the plan of the games, d
 
 <!--- I found that my research question needed to stand out from the rest of the text without looking like a heading, so I made it italic (Styling Requirement)--->
 
-## Final Project Games
-
-<p align="center"> 
-<img width="1000" height="220" alt="Screenshot of all the different game logos, created by Base44. https://base44.com/" src="{static}/images/issue4-images/tomhendriksimpactimg2.webp" />
-</p>
-<!---Copilot helped me center the chart *November 28, 2026 - not during the markdown assignment--->
-
-<style>
-table {
-  margin: 0 auto;
-}
-</style>
-
-|Cyber Breach - Game 1|Fireway Freeway - Game 2|Virus Oversight - Game 3|Shield Your Password - Game 1 2.0|
-| --- | --- | --- | --- |
-| [https://cyber-breach-2b3772f3.base44.app/](https://cyber-breach-2b3772f3.base44.app/) | [https://meticulous-fireway-drive-safe.base44.app/](https://meticulous-fireway-drive-safe.base44.app/) | [https://watch-cyber-guard.base44.app/](https://watch-cyber-guard.base44.app/) | [https://independent-mind-guard-play.base44.app/](https://independent-mind-guard-play.base44.app/) |
-
-
-<p align="center"> 
-<sub> (Links and images to each of the final games developed in this project, which take you to a Base44 A.I. platform. Each link and image is inline with the game labelled above it. Games created by and screenshotted from Base44. https://base44.com/) </sub>
-</p>
-
-<!--- I added a table with links to be inline with my game logos (Styling/Links & Citations Requirement). Although I would prefer the games to be imbedded into this page, I think Markdown can't do it. ---> 
-
 # Project Development
 To complete this project, I needed an organized plan:
 <p align="center">
@@ -82,7 +83,10 @@ First, I needed to research cybersecurity behaviours and serious game design to 
 <!--- I added a hyperlink to my website where I researched the games (Links & Citations Requirement)--->
 
 ### Stage 2: Revised Prototypes 
-<img align="right" width="350" height="420" alt="Images of Progress of Games that were Created through Base44. https://base44.com/" src="{static}/images/issue4-images/tomhendriksimpactimg4.webp"> 
+<div style="float:right; width:350px; margin-left:20px;">
+<img width="350" src="{static}/images/issue4-images/tomhendriksimpactimg4.webp"> 
+<sub> (Image of the progress of making Game 2 through Base44. This shows prototypes 2, 5, and the final. Images are screenshotted from Base44. https://base44.com/) </sub>
+</div>
 
 Second, each game was built through Base44 (an A.I. website builder), which means it was easy to create prototypes, but harder to get everything perfect. Each game went through 9-12 prototype versions. Each prototype was refined based on usability, clarity, and interaction timing. Prototypes of Game 1 continued to be built near the end, since it was the oldest and least polished of the games. However, Game 1 2.0 was never reviewed.
 <!---Copilot helped me how to add the links within a summary dropdown--->
@@ -112,8 +116,6 @@ Game 1 2.0: <a href="https://docs.google.com/document/d/1NIXWIhsZBIa_ccN8kPmHNBk
 <!--- I added a breakdown of all the prototypes for each game (Links & Citations Requirement). This is similar to my workpress website. --->
 
 ### Stage 3: Distribution and Data Collection
-These games were distributed through multiple online platforms, with two primary platforms being used for data collection. These platforms allowed for both quantitative (scaled responses from Tally) and qualitative (user feedback from Play2Review) data on how the games performed and how the scenarios affected users.
-
 <details>
 <summary> Click Here to See Tally Preparations for Each Game </summary>
 
@@ -128,14 +130,9 @@ Game 2: <a href="https://docs.google.com/document/d/16o1LCTP57LCwnSZBTxSDn5AnYFG
 
 Game 3: <a href= "https://docs.google.com/document/d/11hCd61AbggcYyNuUWUra2rptUhOhsnQLSe2g-biJx3o/edit?usp=sharing">Open document</a>
 </br>
-
 </details>
 
-</br>
-<p align="right"> 
-<sub> (Image of the progress of making Game 2 through Base44. </br>
-This shows prototypes 2, 5, and the final. Images </br> are screenshotted from Base44. https://base44.com/) </sub>
-</p>
+These games were distributed through multiple online platforms, with two primary platforms being used for data collection. These platforms allowed for both quantitative (scaled responses from Tally) and qualitative (user feedback from Play2Review) data on how the games performed and how the scenarios affected users.
 
 <!--- I added a breakdown of all the preparation for each game for how to share it (Links & Citations Requirement). This is similar to my workpress website. --->
 
@@ -157,13 +154,12 @@ One major challenge I had was encouraging users to complete the review. While ma
 
 ### 2. Balancing the Serious vs. Entertainment Elements of the Games
 
-<img align="right" width="210" height="325" alt="Image of Locky from Game 1 Prototype, created by and image screenshotted from Base44. https://base44.com/" src="{static}/images/issue4-images/tomhendriksimpactimg6.webp" />
+<div style="float:right; width:250px; margin-left:20px;">
+<img width="210" height="325" alt="Image of Locky from Game 1 Prototype, created by and image screenshotted from Base44. https://base44.com/" src="{static}/images/issue4-images/tomhendriksimpactimg6.webp" />
+<sub> </br> (Image of Locky from Game 1 Prototype. The bot would give advice to users but was cut from the final game. Image is created by and screenshotted from Base44.  https://base44.com/)  </br></sub>
+</div>
 
 Throughout this project, I struggled to balance the serious and entertaining aspects of the games. This challenge became especially important when elements like bright colors, bouncy visuals, and star effects felt inappropriate for a serious theme, such as being hacked. For example, the image on the right shows a small bot named “Locky,” which used these playful features to give players advice. However, it was part of an earlier prototype and was removed because it did not align with the tone I wanted for the final design.
-<br><br><br><br><br><br><br>
-<p align="right"> 
-<sub> (Image of "Locky" from Game 1 Prototype. </br> The bot would give advice to users but </br> was cut from the final game. Image </br> is created by and screenshotted from Base44. </br> https://base44.com/) </sub>
-</p>
 
 
 ### 3. Reddit Account Suspensions
