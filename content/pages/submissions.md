@@ -10,6 +10,8 @@ Summary: Submissions guidelines for authors.
 Author Guidelines are under review
 </div> --->
 
+[Submit Here](https://journal.lib.uoguelph.ca/index.php/CTRLJ/index)
+
 CTRL+ALT+DH publishes once per year. We will begin accepting submissions for the new issue in October 2026 through OJS (more information to come).Only manuscripts of sufficient quality that meet the aims and scope of CTRL+ALT+DH will be reviewed.
 
 
