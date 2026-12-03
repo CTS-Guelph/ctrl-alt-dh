@@ -32,18 +32,15 @@ Conflict of interest arises from circumstances that include, but are not limited
 
 **3.1** Students, editors and reviewers involved in CTRL-ALT-DH are required to declare any conflicts of interest they may have as reviewers and/or editors.
 
-> In completing my reading of this document, and as a student and editor of CTS 4000, I agree to declare any conflict of interest I have as a reviewer and/or editor.
+
 
 **3.2** In case of conflict of interest, students must decline to review submission and/or be involved in the editorial process related to it.
 
-> I declare that in the case of a conflict of interest I will decline to review a submission and/or be involved in the editorial process related to it.
+
 
 **3.3** If a CTS 4000 student believes another student has an undeclared conflict of interest, the students involved are required to meet with the professor, in confidence, to discuss the case.
 
-> If another CTS 4000 student believes I have an undeclared conflict of interest, I agree to meet with the student and professor, in confidence, to discuss the case.
+
 
 **3.4** All CTS 4000 students are responsible for holding fellow peers accountable for declaring conflict of interest, regardless of social bonds.
 
-> I declare that in the case of a conflict of interest I will decline to review a submission or be involved in the editorial process related to it.
-
-> I agree to committing my fellow peers accountable to their conflict of interest regardless of social bond.
