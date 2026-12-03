@@ -38,7 +38,7 @@ Category: issues
 <div class="article">
     <div class="container">
         <img class="article-image"
-        src="{static}/images/issue4-images/icons/benkelaiAmirIcon.webp"
+        src="{static}/images/issue4-images/icons/BenkelaiAmirIcon.webp"
         alt="Cover art drawn by Hailey Polster"
         style="width: 25%;"/>
 
