@@ -27,15 +27,21 @@ I have used Jasleen Mahindru’s “‘Spotify Wrapped’ Unwrapped” article t
 
 Ultimately, this project reveals that power and algorithmic limitations drive data-driven identities. While users believe that their music taste is personal and that Spotify’s recommendations feel intuitive, they do not account for the narrowing of other artists due to Spotify's design. By transforming algorithmic suggestions into a collage, I reclaim the idea that my music taste is interpretive, based on systems, which begs the question of whose identity is being prioritized. It is evident that the identity that is prioritized is Spotify's predictions of my musical identity, rather than acknowledging the complexity within my listening habits.
 
-## Process
 
-![Process image 2](/images/issue4-images/colealexismg2.webp)
+<figure class="art-image">
+<Img src="{static}/images/issue4-images/colealexismg2.webp"
+     alt="TBA">
+</figure>
 
-![Process image 3](/images/issue4-images/colealexismg3.webp)
+<figure class="art-image">
+<Img src="{static}/images/issue4-images/colealexismg3.webp"
+     alt="TBA">
+</figure>
 
-![Process image 4](/images/issue4-images/colealexismg4.webp)
-
----
+<figure class="art-image">
+<Img src="{static}/images/issue4-images/colealexismg4.webp"
+     alt="TBA">
+</figure>
 
 ### References
 
