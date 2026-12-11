@@ -1,4 +1,4 @@
-Title: Issue 4: A Byte of Creativity
+Title: Issue 4: Navigating Digital Anxieties 
 Date: 2026-11-22
 save_as: index.html
 Summary: Issue 04 Index
